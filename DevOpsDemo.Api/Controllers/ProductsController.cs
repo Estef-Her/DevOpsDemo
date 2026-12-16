@@ -30,9 +30,9 @@ public class ProductsController : ControllerBase
     }
 
     [HttpGet]
-    public async Task<ActionResult<List<Product>>> GetPriceMenor2000()
+    public async Task<ActionResult<List<Product>>> GetPriceMenor1000()
     {
-        var products = await _context.Products.Where(p => p.Price<=2000)
+        var products = await _context.Products.Where(p => p.Price<=1000)
             .AsNoTracking()
             .ToListAsync();
 
