@@ -29,6 +29,16 @@ public class ProductsController : ControllerBase
         return Ok(products);
     }
 
+    [HttpGet]
+    public async Task<ActionResult<List<Product>>> GetPriceMenor2000()
+    {
+        var products = await _context.Products.Where(p => p.Price<=2000)
+            .AsNoTracking()
+            .ToListAsync();
+
+        return Ok(products);
+    }
+
     // GET: api/products/1
     [HttpGet("{id:int}")]
     public async Task<ActionResult<Product>> GetById(int id)
