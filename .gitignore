@@ -493,3 +493,4 @@ $RECYCLE.BIN/
 
 # Configuración local
 appsettings.Local.json
+.env

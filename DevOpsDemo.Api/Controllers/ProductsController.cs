@@ -29,7 +29,7 @@ public class ProductsController : ControllerBase
         return Ok(products);
     }
 
-    [HttpGet]
+    [HttpGet("menor-1000")]
     public async Task<ActionResult<List<Product>>> GetPriceMenor1000()
     {
         var products = await _context.Products.Where(p => p.Price<=1000)
