@@ -7,6 +7,6 @@ public static class ProductRules
         decimal price)
     {
         return !string.IsNullOrWhiteSpace(name)
-            && price > 0;
+            && price >= 0;
     }
 }
